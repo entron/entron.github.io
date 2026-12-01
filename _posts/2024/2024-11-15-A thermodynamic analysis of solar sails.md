@@ -4,6 +4,10 @@ date: 2024-11-15 21:25:00 +0100
 categories: [physics]
 tags: [paper]     # TAG names should always be lowercase
 math: true
+image:
+  path: /assets/2024/solarsail_fig1.png
+  alt: Figure 1 of the solar sail analysis
+  hide_in_header: true
 ---
 
 I wrote a simple paper to demonstrate that Carnot's theorem is consistent with solar sails during my undergraduate studies at the Nanjing Institute of Meteorology in 2003-2004. It was originally published in Chinese in the physics education journal College Physics: [大学物理 (College Physics), 2005, 24(6): 62-62](https://dxwl.bnu.edu.cn/CN/abstract/abstract3001.shtml).

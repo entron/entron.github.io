@@ -3,11 +3,10 @@ title: "BLDC: From Basic Physics to Control Theory"
 categories: [robotics]
 tags: [BLDC, FOC]
 math: true
+image:
+  path: /assets/2025/foc_setup.jpg
+  alt: My BLDC Experiment Setup
 ---
-
-
-![My FOC Setup](/assets/2025/foc_setup.jpg)
-_My BLDC Experiment Setup_
 
 I learned that the joints in robots are mainly using BLDC motor + FOC control. 
 To have a better understanding, I bought two sets of small BLDC + MT6701 magnetic encoder + SimpleFOC mini board during this summear holiday in China.

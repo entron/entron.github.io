@@ -4,6 +4,10 @@ categories: [AI]
 tags: [Gemma3, Huggingface, LLM]     # TAG names should always be lowercase
 math: false
 mermaid: false
+image:
+  path: /assets/2025/John_1.jpg
+  alt: In the beginning was the Word
+  hide_in_header: true
 ---
 
 In [the first post of this series]({% post_url 2025/2025-04-11-Try Gemma3 using Hugging Face Part 1 %}), we examined the specifications of the Gemma 3 model.

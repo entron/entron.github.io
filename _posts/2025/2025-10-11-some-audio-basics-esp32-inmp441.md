@@ -5,6 +5,10 @@ layout: post
 categories: [robotics]
 tags: [audio, inmp441, esp32, i2s]
 math: true
+image:
+  path: /assets/2025/sound_direction_exp.jpg
+  alt: My sound direction experiment
+  hide_in_header: true
 ---
 
 After a decade-long pause, I resumed my hobby of building robots this summer holiday.
