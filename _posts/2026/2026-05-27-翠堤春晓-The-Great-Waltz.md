@@ -5,10 +5,10 @@ date: 2026-05-27 12:00:00
 categories: [时空波动]
 tags: [电影, 摄影, 音乐]
 lang: zh
+image:
+  path: /assets/2026/the-great-waltz.jpg
+  alt: The Great Waltz
 ---
-
-![The Great Waltz](/assets/2026/the-great-waltz.jpg)
-
 
 最近看了一部1938年的黑白电影电影《翠堤春晓》（The Great Waltz）。 这部电影超出了我的预期。
 

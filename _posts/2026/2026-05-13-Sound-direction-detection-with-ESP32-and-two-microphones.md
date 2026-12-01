@@ -5,6 +5,10 @@ layout: post
 categories: [robotics]
 tags: [esp32, audio, INMP441]
 math: false
+image:
+  path: /assets/2026/web_monitor.png
+  alt: Web Monitor
+  hide_in_header: true
 ---
 
 I have just open-sourced my little sound direction detection project here:

@@ -5,9 +5,10 @@ layout: post
 categories: [时空波动]
 tags: [Voyager, NASA]
 math: false
+image:
+  path: /assets/2026/Voyager_spacecraft.jpg
+  alt: Voyager spacecraft
 ---
-
-![The Voyager Mission](/assets/2026/Voyager_spacecraft.jpg)
 
 I learned about [@NASAVoyager](https://x.com/NASAVoyager) when I was about 10, from old kids’ science magazines published around 1980, either *我们爱科学* or *少年科学画报*. Those magazines were originally bought by my grandpa for my aunts when they were kids. I spent countless hours reading them and probably read each issue more than 50 times. I recently watched the BBC documentary [*The Farthest: Voyager’s Interstellar Journey*](https://www.bbc.co.uk/programmes/b09gvnty), and all the excitement I felt in childhood came came back. 
 
