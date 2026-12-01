@@ -1,0 +1,7 @@
+{% if page.image.hide_in_header == true %}
+  <style>
+    article > header .post-meta > div:has(> .preview-img) {
+      display: none;
+    }
+  </style>
+{% endif %}
