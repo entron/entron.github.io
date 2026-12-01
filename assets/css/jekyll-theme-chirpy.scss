@@ -4,6 +4,7 @@
 @use 'abstracts/variables' with (
   $theme: '{{ site.theme_mode }}'
 );
+@use 'abstracts/breakpoints';
 
 /* prettier-ignore */
 @use 'main
@@ -12,9 +13,37 @@
 {%- endif -%}
 ';
 
-#post-list .preview-img img {
-  object-fit: contain;
-  object-position: right center;
+#post-list {
+  .preview-img {
+    aspect-ratio: auto;
+    width: fit-content;
+    height: auto;
+    margin-inline-start: auto;
+
+    &:not(.no-bg) {
+      background: transparent;
+    }
+
+    img {
+      display: block;
+      width: auto;
+      height: auto;
+      max-height: 11rem;
+      object-fit: contain;
+    }
+  }
+
+  @include breakpoints.md {
+    .post-preview > .col-md-5 {
+      width: auto;
+      max-width: calc(100% * 5 / 12);
+    }
+
+    .post-preview > .col-md-7 {
+      flex: 1;
+      min-width: 0;
+    }
+  }
 }
 
 article > header .preview-img {
